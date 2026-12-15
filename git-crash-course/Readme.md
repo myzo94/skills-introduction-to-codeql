@@ -68,15 +68,37 @@ git remote add https://github.com/ORIGINAL-OWNER/Spoon-Knife.git
 
 ## Branches
 
+## List Branches
+```sh
+git branch
+```
+
 ### New Branch Create
 ```sh
 git branch dev
 ```
+
 ### Checkout the branch
 ```sh
 git checkout dev
 ```
 
+### Create new branch and checkout
+```sh
+git checkout -b dev
+```
+
+### Delete branch 
+```sh
+git branch -D dev
+```
+
+### Rename the branch name
+```sh
+git branch -m dev dev-rename
+```
+> dev: old branch name
+> dev-rename: *New Branch Name*
 
 ## Remotes
 
