@@ -42,6 +42,10 @@ When we want to commit code we can write git commit which will open up the commi
 ```
 git commit
 ```
+### Commit with message 
+``` sh
+git commit -a -m "add readme file"
+```
 
 ### See the global editor
 ```
@@ -101,3 +105,6 @@ git push
 ```sh
 rm -rf "project-name"
 ```
+
+## Link
+http://github.com/codespaces
