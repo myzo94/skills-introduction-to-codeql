@@ -52,8 +52,31 @@ git commit -a -m "add readme file"
 git config --global core.editor emacs
 git config 
 ```
+## Remote Repsitory (*Fork*)
+You might fork a project to propose changes to the upstream repository. In this case, it's good practice to sync your fork with the upstream repository regularly.
+
+```sh
+git remote -v
+```
+> fetch 
+> push
+> If require, pleaes add remote repository 
+
+```sh
+git remote add https://github.com/ORIGINAL-OWNER/Spoon-Knife.git
+```
 
 ## Branches
+
+### New Branch Create
+```sh
+git branch dev
+```
+### Checkout the branch
+```sh
+git checkout dev
+```
+
 
 ## Remotes
 
